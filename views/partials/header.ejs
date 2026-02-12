@@ -1,0 +1,20 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="logo-block">
+      <img src="/images/logo.jpeg" alt="Destech Innovation Ltd" class="header-logo-img">
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="/" class="<%= page === 'home' ? 'active' : '' %>">Home</a></li>
+        <li><a href="/about" class="<%= page === 'about' ? 'active' : '' %>">About</a></li>
+        <li><a href="/services" class="<%= page === 'services' ? 'active' : '' %>">Services</a></li>
+        <li><a href="/contact" class="<%= page === 'contact' ? 'active' : '' %>">Contact</a></li>
+      </ul>
+    </nav>
+      <div class="header-right">
+        <a href="#" class="icon-link" aria-label="Search"><i class="fas fa-search"></i></a>
+        <a href="tel:+447463057427" class="header-phone"><i class="fas fa-phone-alt"></i> +44 7463 057427</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>

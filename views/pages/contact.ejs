@@ -1,0 +1,79 @@
+<%- include('../partials/head', { title: 'Contact' }) %>
+<body class="page-contact">
+<%- include('../partials/navbar', { page: 'contact' }) %>
+
+<main>
+  <!-- Hero -->
+  <section class="contact-hero">
+    <div class="contact-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1423666639041-f56000c27a9a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"></div>
+    <div class="contact-hero-overlay"></div>
+    <div class="container contact-hero-inner">
+      <span class="contact-hero-label">Get in touch</span>
+      <h1 class="contact-hero-title">Contact Us</h1>
+      <p class="contact-hero-lead">Have a problem worth solving? Discuss your idea, project, or data challenge with our team.</p>
+    </div>
+  </section>
+
+  <!-- Contact content -->
+  <section class="contact-section">
+    <div class="container">
+      <% if (typeof sent !== 'undefined' && sent) { %>
+      <div class="contact-alert contact-alert-success" role="status">
+        <i class="fas fa-check-circle" aria-hidden="true"></i>
+        <span>Thank you. We'll be in touch soon.</span>
+      </div>
+      <% } %>
+
+      <div class="contact-grid">
+        <!-- Info column -->
+        <aside class="contact-info-column">
+          <div class="contact-info-card">
+            <span class="contact-info-icon" aria-hidden="true"><i class="fas fa-building"></i></span>
+            <h2 class="contact-info-title">Destech Innovation Ltd</h2>
+            <p class="contact-info-meta">Company Number: 16945893</p>
+            <p class="contact-info-meta">Registered in the United Kingdom</p>
+          </div>
+          <div class="contact-info-card contact-info-cta">
+            <span class="contact-info-icon" aria-hidden="true"><i class="fas fa-comments"></i></span>
+            <p class="contact-info-text">We'd love to hear from you. Use the form or reach out directly to start a conversation.</p>
+          </div>
+        </aside>
+
+        <!-- Form column -->
+        <div class="contact-form-column">
+          <div class="contact-form-card">
+            <h2 class="contact-form-heading">Send a message</h2>
+            <form class="contact-form" action="/contact" method="post">
+              <div class="form-row form-row-split">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" required placeholder="Your name" autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required placeholder="you@example.com" autocomplete="email">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="e.g. Discovery call, project enquiry" autocomplete="off">
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Tell us about your project or question..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary contact-form-submit">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%- include('../partials/footer') %>
+</body>
+</html>

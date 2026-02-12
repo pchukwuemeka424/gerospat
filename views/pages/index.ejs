@@ -1,0 +1,259 @@
+<%- include('../partials/head', { title: 'Home' }) %>
+<body>
+<%- include('../partials/navbar', { page: 'home' }) %>
+
+<main>
+  <!-- Hero Slider -->
+  <section class="hero-slider" aria-label="Hero carousel">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <h1>We Build Great Data & Software Products</h1>
+          <p class="hero-lead">Destech Innovation Ltd is a UK-based technology startup building modern software, geospatial intelligence solutions, and data-driven platforms. We help organisations move from raw data to insight, and from insight to action.</p>
+          <div class="hero-cta">
+            <a href="/services" class="btn btn-primary">Our Services</a>
+            <a href="/contact" class="btn btn-secondary">Get A Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: url('https://blog.junipersys.com/wp-content/uploads/2023/11/AdobeStock_479874032-scaled.jpeg');">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <h1>Geospatial Intelligence & Location Analytics</h1>
+          <p class="hero-lead">From GIS and remote sensing to predictive spatial modelling — we turn complex spatial data into clear, actionable insight for environment, infrastructure, and planning.</p>
+          <div class="hero-cta">
+            <a href="/services#geospatial" class="btn btn-primary">Geospatial Services</a>
+            <a href="/contact" class="btn btn-secondary">Get A Quote</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <h1>Software, Data & Cloud Solutions</h1>
+          <p class="hero-lead">Modern software from MVPs to full-scale platforms. Clean datasets, analytics dashboards, and secure cloud-hosted data platforms — built to scale.</p>
+          <div class="hero-cta">
+            <a href="/services" class="btn btn-primary">View Services</a>
+            <a href="/contact" class="btn btn-secondary">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="hero-prev" aria-label="Previous slide">‹</button>
+    <button type="button" class="hero-next" aria-label="Next slide">›</button>
+    <div class="hero-dots" role="tablist" aria-label="Slide navigation">
+      <button type="button" class="hero-dot active" aria-label="Slide 1" data-index="0" role="tab"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2" data-index="1" role="tab"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3" data-index="2" role="tab"></button>
+    </div>
+  </section>
+
+  <!-- Feature Cards -->
+  <section class="section-features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-cogs"></i></div>
+          <h3>Quality and Reliability</h3>
+          <p>We deliver scalable software and data platforms built for speed, security, and long-term reliability.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-users"></i></div>
+          <h3>Experienced Team</h3>
+          <p>Our team blends software development, geospatial science, data engineering, and applied AI.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-globe-americas"></i></div>
+          <h3>Geospatial Intelligence</h3>
+          <p>Location intelligence for environment, infrastructure, risk, and planning — from data to decision.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section class="section-about" id="who-we-are">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Team collaboration" width="800" height="533" loading="lazy">
+        </div>
+        <div class="about-body">
+          <span class="section-label">About Us</span>
+          <h2 class="section-title">Destech Innovation Ltd</h2>
+          <p>We were founded with a clear goal: to make advanced data and technology accessible, usable, and valuable for organisations of all sizes. As data volumes grow and systems become more complex, many teams struggle to turn information into decisions. We exist to close that gap.</p>
+          <p>We operate as a lean, innovation-driven technology partner — hands-on, collaborative, and outcome-focused.</p>
+          <a href="/about" class="btn btn-primary">Read More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>We Provide Professional and High-Quality Data & Software Services</h2>
+      <a href="/contact" class="btn btn-topbar">Get A Quote</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section-services" id="services-overview">
+    <div class="container">
+      <span class="section-label">Our Services</span>
+      <h2 class="section-title">We Offer Services</h2>
+      <div class="services-cards">
+        <article class="service-card-tpl">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Software development" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Software Development</h3>
+            <p>Modern software from MVPs to full-scale platforms: web apps, mobile apps, SaaS, APIs, and business systems.</p>
+            <a href="/services#software" class="btn btn-outline">Read More</a>
+          </div>
+        </article>
+        <article class="service-card-tpl">
+          <div class="card-image">
+            <img src="https://cdn.prod.website-files.com/661d3eb71206816721de681d/681536920d8a7a7db88add9b_66f5774f59de0108f3f91a0f_geospatial_analytics.1.webp" alt="Geospatial analytics and location intelligence mapping" loading="lazy" width="600" height="400">
+          </div>
+          <div class="card-body">
+            <div class="card-icon"><i class="fas fa-map-marked-alt"></i></div>
+            <h3>Geospatial Analytics</h3>
+            <p>Location intelligence for environment, infrastructure, risk, and planning. GIS, remote sensing, ML and AI.</p>
+            <a href="/services#geospatial" class="btn btn-outline">Read More</a>
+          </div>
+        </article>
+        <article class="service-card-tpl">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Data and consultancy" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>IT Consultancy</h3>
+            <p>Digital transformation, cloud migration, data strategy, ML/AI solutions, and vendor evaluation.</p>
+            <a href="/services#consultancy" class="btn btn-outline">Read More</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats / Industrial -->
+  <section class="section-stats">
+    <div class="stats-left">
+      <div class="container">
+        <h2>Best Provider for Data & Software Services</h2>
+        <p>We build practical, scalable digital products that solve real problems. From clean datasets to analytics dashboards and secure cloud platforms — we deliver impact.</p>
+      </div>
+    </div>
+    <div class="stats-right">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Data and technology" loading="lazy">
+      <div class="stat-boxes">
+        <div class="stat-box"><span class="number">500+</span><span class="label">Projects Delivered</span></div>
+        <div class="stat-box"><span class="number">50+</span><span class="label">Research & Publications</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Projects -->
+  <section class="section-projects" id="deliverables">
+    <div class="container">
+      <span class="section-label">Our Projects</span>
+      <h2 class="section-title">What We Deliver</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Analytics" loading="lazy">
+          <div class="overlay"><span class="overlay-icon"><i class="fas fa-chart-pie"></i></span><h4>Analytics & Dashboards</h4><span>Data Products</span></div>
+        </div>
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Software" loading="lazy">
+          <div class="overlay"><span class="overlay-icon"><i class="fas fa-code"></i></span><h4>Software Products</h4><span>Development</span></div>
+        </div>
+        <div class="project-card">
+          <img src="https://geospatialworld.net/wp-content/uploads/2019/09/Top-7-Benefits-of-Geospatial-Data-in-Driving-Analytic-1.png" alt="Geospatial platforms and location intelligence" loading="lazy" width="400" height="300">
+          <div class="overlay"><span class="overlay-icon"><i class="fas fa-satellite"></i></span><h4>Geospatial Platforms</h4><span>Location Intelligence</span></div>
+        </div>
+        <div class="project-card">
+          <img src="https://cdn.prod.website-files.com/661d3eb71206816721de681d/681536920d8a7a7db88add9b_66f5774f59de0108f3f91a0f_geospatial_analytics.1.webp" alt="Data and geospatial analytics" loading="lazy">
+          <div class="overlay"><span class="overlay-icon"><i class="fas fa-database"></i></span><h4>Data Platforms</h4><span>Cloud & Hosting</span></div>
+        </div>
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Research" loading="lazy">
+          <div class="overlay"><span class="overlay-icon"><i class="fas fa-microscope"></i></span><h4>Research & Intelligence</h4><span>Advisory</span></div>
+        </div>
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Consultancy" loading="lazy">
+          <div class="overlay"><span class="overlay-icon"><i class="fas fa-lightbulb"></i></span><h4>Digital Transformation</h4><span>Consultancy</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section class="section-testimonial">
+    <div class="testimonial-left">
+      <div class="container">
+        <blockquote>It's always a joy to hear that the work we do has positively impacted our clients — from data to insight, and insight to action.</blockquote>
+      </div>
+    </div>
+    <div class="testimonial-right">
+      <div class="container">
+        <span class="section-label">Testimonial</span>
+        <p>"DESTECH helped us turn complex spatial data into clear, actionable insight. The team's expertise in geospatial analytics and software delivery was exceptional."</p>
+        <div class="testimonial-author">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Client">
+          <div>
+            <div class="name">Client</div>
+            <div class="role">Environmental & Planning Sector</div>
+          </div>
+        </div>
+        <div class="testimonial-dots"><span class="active"></span><span></span><span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section class="section-blog">
+    <div class="container">
+      <span class="section-label">Blog Posts</span>
+      <h2 class="section-title">Latest Blog Updates</h2>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Insights" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="date">1 February 2025</div>
+            <h3>From Data to Decision: Building Data-Driven Products</h3>
+            <a href="/insights" class="btn btn-primary">Read More</a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="card-image">
+            <img src="https://geospatialworld.net/wp-content/uploads/2019/09/Top-7-Benefits-of-Geospatial-Data-in-Driving-Analytic-1.png" alt="Geospatial intelligence for environmental monitoring" loading="lazy" width="600" height="400">
+          </div>
+          <div class="card-body">
+            <h3>Geospatial Intelligence for Environmental Monitoring</h3>
+            <a href="/insights" class="btn btn-primary">Read More</a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Analytics" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Technical Blogs and Industry Insights</h3>
+            <a href="/insights" class="btn btn-primary">Read More</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%- include('../partials/footer') %>
+</body>
+</html>

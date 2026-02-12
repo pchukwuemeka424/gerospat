@@ -1,0 +1,272 @@
+<%- include('../partials/head', { title: 'Services' }) %>
+<body class="page-services">
+<%- include('../partials/navbar', { page: 'services' }) %>
+
+<main>
+  <!-- Hero -->
+  <section class="services-hero">
+    <div class="services-hero-bg" style="background-image: url('https://blog.junipersys.com/wp-content/uploads/2023/11/AdobeStock_479874032-scaled.jpeg');"></div>
+    <div class="services-hero-overlay"></div>
+    <div class="container services-hero-inner">
+      <span class="services-hero-label">What we offer</span>
+      <h1 class="services-hero-title">Our Services</h1>
+      <p class="services-hero-lead">Specialised IT services tailored to your needs — from software and geospatial intelligence to advisory and cloud.</p>
+    </div>
+  </section>
+
+  <!-- Quick nav (anchor links) -->
+  <nav class="services-nav" aria-label="Services navigation">
+    <div class="container">
+      <div class="services-nav-inner">
+        <a href="#software" class="services-nav-link"><i class="fas fa-code"></i> Software</a>
+        <a href="#geospatial" class="services-nav-link"><i class="fas fa-map-location-dot"></i> Geospatial</a>
+        <a href="#research" class="services-nav-link"><i class="fas fa-flask"></i> Research</a>
+        <a href="#advisory" class="services-nav-link"><i class="fas fa-chart-line"></i> Advisory</a>
+        <a href="#platforms" class="services-nav-link"><i class="fas fa-database"></i> Platforms</a>
+        <a href="#consultancy" class="services-nav-link"><i class="fas fa-lightbulb"></i> Consultancy</a>
+        <a href="#data-hosting" class="services-nav-link"><i class="fas fa-cloud"></i> Data & Cloud</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Software Development -->
+  <section class="services-block" id="software">
+    <div class="container">
+      <article class="service-card service-card-split">
+        <div class="service-card-header">
+          <span class="service-card-icon" aria-hidden="true"><i class="fas fa-code"></i></span>
+          <h2 class="service-card-title">Software Development</h2>
+          <p class="service-card-lead">We design and build modern software products from MVPs to full-scale platforms. Our focus is on speed, usability, and scalability, without compromising security or reliability.</p>
+        </div>
+        <div class="service-card-body service-card-grid">
+          <div class="service-card-col">
+            <h3 class="service-card-subtitle">What We Build</h3>
+            <ul class="service-list">
+              <li><i class="fas fa-check"></i> Web applications and dashboards</li>
+              <li><i class="fas fa-check"></i> Mobile apps (Android and iOS)</li>
+              <li><i class="fas fa-check"></i> SaaS products and subscription platforms</li>
+              <li><i class="fas fa-check"></i> Business systems (CRM, ERP, order management)</li>
+              <li><i class="fas fa-check"></i> Automation tools and internal workflows</li>
+              <li><i class="fas fa-check"></i> APIs and system integrations</li>
+            </ul>
+          </div>
+          <div class="service-card-col">
+            <h3 class="service-card-subtitle">How We Build</h3>
+            <ol class="service-process">
+              <li>Problem discovery and rapid scoping</li>
+              <li>Product design and architecture</li>
+              <li>Iterative development and testing</li>
+              <li>Cloud deployment and optimisation</li>
+              <li>Continuous improvement and scaling</li>
+            </ol>
+            <p class="service-card-note">We use modern frameworks and cloud-native stacks to ensure products grow with your business.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Geospatial -->
+  <section class="services-block services-block-alt" id="geospatial">
+    <div class="container">
+      <article class="service-card service-card-featured">
+        <div class="service-card-image-wrap">
+          <img src="https://cdn.prod.website-files.com/661d3eb71206816721de681d/681536920d8a7a7db88add9b_66f5774f59de0108f3f91a0f_geospatial_analytics.1.webp" alt="Geospatial mapping, GIS and location intelligence" width="800" height="533" loading="lazy">
+        </div>
+        <div class="service-card-content">
+          <span class="service-card-icon" aria-hidden="true"><i class="fas fa-map-location-dot"></i></span>
+          <h2 class="service-card-title">Geospatial Analytics & Environmental Intelligence</h2>
+          <p class="service-card-lead">We specialise in geospatial analytics — applying location intelligence to real-world challenges across environment, infrastructure, risk, and planning. By combining GIS, remote sensing, machine learning, and large-scale data processing, we turn complex spatial data into clear, actionable insight.</p>
+          <div class="service-card-body service-card-grid">
+            <div class="service-card-col">
+              <h3 class="service-card-subtitle">Capabilities</h3>
+              <ul class="service-list">
+                <li><i class="fas fa-check"></i> Spatial data processing and modelling</li>
+                <li><i class="fas fa-check"></i> Environmental and climate monitoring</li>
+                <li><i class="fas fa-check"></i> Land-use and change detection analysis</li>
+                <li><i class="fas fa-check"></i> Risk, vulnerability, and suitability mapping</li>
+                <li><i class="fas fa-check"></i> Satellite and remote sensing analytics</li>
+                <li><i class="fas fa-check"></i> Predictive spatial modelling using ML and AI</li>
+              </ul>
+            </div>
+            <div class="service-card-col">
+              <h3 class="service-card-subtitle">Use Cases</h3>
+              <ul class="service-list">
+                <li><i class="fas fa-check"></i> Environmental monitoring and compliance</li>
+                <li><i class="fas fa-check"></i> Infrastructure and land-use planning</li>
+                <li><i class="fas fa-check"></i> Resource and risk assessment</li>
+                <li><i class="fas fa-check"></i> Policy support and research projects</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Research & Intelligence -->
+  <section class="services-block" id="research">
+    <div class="container">
+      <article class="service-card">
+        <div class="service-card-header">
+          <span class="service-card-icon" aria-hidden="true"><i class="fas fa-flask"></i></span>
+          <h2 class="service-card-title">Research & Intelligence Services</h2>
+          <p class="service-card-lead">We provide research and intelligence services for organisations that need evidence, insight, and clarity.</p>
+        </div>
+        <div class="service-card-body">
+          <h3 class="service-card-subtitle">What We Do</h3>
+          <ul class="service-list service-list-inline">
+            <li><i class="fas fa-check"></i> Applied research and analytical studies</li>
+            <li><i class="fas fa-check"></i> Technical and scientific intelligence</li>
+            <li><i class="fas fa-check"></i> Market and sector analysis</li>
+            <li><i class="fas fa-check"></i> Insight synthesis from complex datasets</li>
+            <li><i class="fas fa-check"></i> Custom intelligence products and briefs</li>
+          </ul>
+          <p class="service-card-note">Our outputs are designed for decision-makers — clear, defensible, and action-oriented.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Advisory -->
+  <section class="services-block services-block-alt" id="advisory">
+    <div class="container">
+      <article class="service-card">
+        <div class="service-card-header">
+          <span class="service-card-icon" aria-hidden="true"><i class="fas fa-chart-line"></i></span>
+          <h2 class="service-card-title">Data-Driven Advisory & Reporting</h2>
+          <p class="service-card-lead">We help teams make smarter decisions using their data.</p>
+        </div>
+        <div class="service-card-body">
+          <h3 class="service-card-subtitle">Services</h3>
+          <ul class="service-list service-list-inline">
+            <li><i class="fas fa-check"></i> Analytical and performance reports</li>
+            <li><i class="fas fa-check"></i> Trend and impact analysis</li>
+            <li><i class="fas fa-check"></i> Decision-support dashboards</li>
+            <li><i class="fas fa-check"></i> Strategy and policy briefs</li>
+            <li><i class="fas fa-check"></i> Technical and compliance reporting</li>
+          </ul>
+          <p class="service-card-note">We focus on insight, not just charts.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Platforms -->
+  <section class="services-block" id="platforms">
+    <div class="container">
+      <article class="service-card">
+        <div class="service-card-header">
+          <span class="service-card-icon" aria-hidden="true"><i class="fas fa-database"></i></span>
+          <h2 class="service-card-title">Information Platforms & Portals</h2>
+          <p class="service-card-lead">We design and build information platforms that make data usable.</p>
+        </div>
+        <div class="service-card-body">
+          <h3 class="service-card-subtitle">Platform Features</h3>
+          <ul class="service-list service-list-inline">
+            <li><i class="fas fa-check"></i> Interactive dashboards and data portals</li>
+            <li><i class="fas fa-check"></i> Secure user access and permissions</li>
+            <li><i class="fas fa-check"></i> Data visualisation and exploration tools</li>
+            <li><i class="fas fa-check"></i> API-driven data services</li>
+          </ul>
+          <p class="service-card-note">These platforms power transparency, collaboration, and faster decision-making.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Consultancy -->
+  <section class="services-block services-block-alt" id="consultancy">
+    <div class="container">
+      <article class="service-card service-card-split">
+        <div class="service-card-header">
+          <span class="service-card-icon" aria-hidden="true"><i class="fas fa-lightbulb"></i></span>
+          <h2 class="service-card-title">IT Consultancy & Digital Transformation</h2>
+          <p class="service-card-lead">We provide strategic and technical IT consultancy for organisations modernising their digital stack.</p>
+        </div>
+        <div class="service-card-body service-card-grid">
+          <div class="service-card-col">
+            <h3 class="service-card-subtitle">Areas of Focus</h3>
+            <ul class="service-list">
+              <li><i class="fas fa-check"></i> Digital transformation strategy</li>
+              <li><i class="fas fa-check"></i> System architecture and cloud migration</li>
+              <li><i class="fas fa-check"></i> Data and analytics strategy</li>
+              <li><i class="fas fa-check"></i> Machine learning and AI solutions</li>
+              <li><i class="fas fa-check"></i> Cybersecurity and IT risk assessment</li>
+              <li><i class="fas fa-check"></i> Technology selection and vendor evaluation</li>
+            </ul>
+          </div>
+          <div class="service-card-col">
+            <h3 class="service-card-subtitle">Typical Clients</h3>
+            <ul class="service-list">
+              <li><i class="fas fa-check"></i> Startups and scale-ups</li>
+              <li><i class="fas fa-check"></i> SMEs and growing organisations</li>
+              <li><i class="fas fa-check"></i> Public sector and innovation programmes</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Data Hosting -->
+  <section class="services-block" id="data-hosting">
+    <div class="container">
+      <article class="service-card service-card-split">
+        <div class="service-card-header">
+          <span class="service-card-icon" aria-hidden="true"><i class="fas fa-cloud"></i></span>
+          <h2 class="service-card-title">Data Processing, Hosting & Cloud Services</h2>
+          <p class="service-card-lead">We run secure, scalable data infrastructure so teams can focus on insight and growth.</p>
+        </div>
+        <div class="service-card-body service-card-grid">
+          <div class="service-card-col">
+            <h3 class="service-card-subtitle">What We Handle</h3>
+            <ul class="service-list">
+              <li><i class="fas fa-check"></i> Data ingestion and processing (structured and unstructured)</li>
+              <li><i class="fas fa-check"></i> Data cleaning, transformation, and validation</li>
+              <li><i class="fas fa-check"></i> ETL and ELT pipelines</li>
+              <li><i class="fas fa-check"></i> Cloud data platforms and warehouses</li>
+              <li><i class="fas fa-check"></i> Hosting for databases, apps, and APIs</li>
+            </ul>
+          </div>
+          <div class="service-card-col">
+            <h3 class="service-card-subtitle">Reliability & Security</h3>
+            <ul class="service-list">
+              <li><i class="fas fa-check"></i> Backup and recovery</li>
+              <li><i class="fas fa-check"></i> Secure data storage</li>
+              <li><i class="fas fa-check"></i> Monitoring and performance optimisation</li>
+            </ul>
+            <p class="service-card-note">Delivered on AWS, Azure, and Google Cloud.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section class="services-block services-block-alt services-industries">
+    <div class="container">
+      <h2 class="services-section-heading">Industries We Work With</h2>
+      <div class="industries-tags">
+        <span class="industry-tag"><i class="fas fa-laptop-code"></i> Technology & digital startups</span>
+        <span class="industry-tag"><i class="fas fa-leaf"></i> Energy & environment</span>
+        <span class="industry-tag"><i class="fas fa-truck-fast"></i> Retail, logistics & operations</span>
+        <span class="industry-tag"><i class="fas fa-building-columns"></i> Public sector & NGOs</span>
+        <span class="industry-tag"><i class="fas fa-microscope"></i> Research & innovation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="services-cta">
+    <div class="container">
+      <h2 class="services-cta-title">Ready to get started?</h2>
+      <p class="services-cta-lead">Tell us about your project and we’ll get back to you.</p>
+      <a href="/contact" class="btn btn-topbar services-cta-btn"><i class="fas fa-arrow-right"></i> Contact Us</a>
+    </div>
+  </section>
+</main>
+
+<%- include('../partials/footer') %>
+</body>
+</html>
